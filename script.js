@@ -25,7 +25,6 @@ function calcularMDC(a, b) {
 }
 
 /**
- * Função que pega os valores do HTML, inicia o cálculo e exibe o resultado
  */
 function iniciarCalculo() {
     // Limpa os passos da execução anterior
