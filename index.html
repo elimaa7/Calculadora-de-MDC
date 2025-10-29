@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de MDC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de MDC</h1>
+        <p>Use o Algoritmo de Euclides (Recursivo) para encontrar o Máximo Divisor Comum de dois números.</p>
+        
+        <div class="input-group">
+            <label for="numA">Primeiro Número (A):</label>
+            <input type="number" id="numA" value="48" min="0">
+        </div>
+
+        <div class="input-group">
+            <label for="numB">Segundo Número (B):</label>
+            <input type="number" id="numB" value="18" min="0">
+        </div>
+        
+        <button onclick="iniciarCalculo()">Calcular MDC</button>
+        
+        <div class="resultado-area">
+            <h2>Resultado:</h2>
+            <p id="resultado">Insira os números e clique em Calcular.</p>
+        </div>
+
+        <div class="passos-area">
+            <h3>Passos da Recursão:</h3>
+            <ul id="passos">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
